@@ -5,4 +5,4 @@
 --   (isi email dan kata sandi, centang "Auto Confirm User").
 -- Ganti email dan nama di bawah, lalu Run.
 -- =============================================================
-select public.bootstrap_admin('sidkc2631@gmail.com', 'Superadmin');
+select public.bootstrap_admin('GANTI-DENGAN-EMAIL-ANDA@contoh.com', 'GANTI DENGAN NAMA LENGKAP ANDA');

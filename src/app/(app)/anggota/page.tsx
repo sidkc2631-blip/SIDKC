@@ -84,7 +84,9 @@ export default function AnggotaPage() {
 
   const keyword = search.trim().toLowerCase();
   const seeBirth = canSeeBirthInfo(currentUser.role);
-  const filtered = sortedMembers.filter(
+  // Admin hanya muncul di tab Akun & Peran, tidak di daftar anggota.
+  const listedMembers = sortedMembers.filter((member) => member.role !== "admin");
+  const filtered = listedMembers.filter(
     (member) =>
       (bidangFilter === "all" || member.bidangId === bidangFilter) &&
       (!keyword ||
@@ -231,7 +233,7 @@ export default function AnggotaPage() {
           ))}
         </select>
         <span className="result-count">
-          Menampilkan {filtered.length} dari {data.members.length} anggota
+          Menampilkan {filtered.length} dari {listedMembers.length} anggota
         </span>
       </div>
 
@@ -313,7 +315,7 @@ export default function AnggotaPage() {
         <div>
           <h1>Daftar Anggota &amp; Struktur</h1>
           <p>
-            Pohon struktur kepengurusan dan tabel data anggota {data.members.length} orang.
+            Pohon struktur kepengurusan dan tabel data anggota {listedMembers.length} orang.
             Pilih tab untuk melihat pohon struktur atau tabel anggota. Struktur tersusun
             otomatis dari peran dan bidang di bagian Akun & Peran.
           </p>
@@ -352,7 +354,7 @@ export default function AnggotaPage() {
         >
           <Icon name="users" size={16} />
           Tabel Anggota
-          <span className="tab-count">{data.members.length}</span>
+          <span className="tab-count">{listedMembers.length}</span>
         </button>
       </div>
 

@@ -5,11 +5,9 @@ import { useEffect, useState, type FormEvent } from "react";
 import { useApp } from "../../components/AppProvider";
 import { Icon } from "../../components/ui";
 import { config } from "../../lib/config";
-import { roleLabel, ROLE_ORDER, type Role } from "../../lib/permissions";
 
 const FEATURES = [
   "Data anggota, program kerja, keuangan, dan surat tersusun rapi.",
-  "Hak akses tiap peran diatur otomatis.",
   "Akun dibuat oleh Admin organisasi.",
 ];
 
@@ -65,13 +63,6 @@ export default function LoginPage() {
               </li>
             ))}
           </ul>
-          <div className="auth-roles">
-            {ROLE_ORDER.map((role: Role) => (
-              <span className="auth-role-chip" key={role}>
-                {roleLabel(role)}
-              </span>
-            ))}
-          </div>
         </aside>
 
         <section className="auth-form">
