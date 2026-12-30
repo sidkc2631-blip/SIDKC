@@ -30,8 +30,8 @@ export const config = {
   //   - Publishable key (kunci "anon"/"publishable"). JANGAN isi dengan secret/service_role key!
   // ---------------------------------------------------------------
   supabase: {
-    url: "https://GANTI-DENGAN-PROJECT-ANDA.supabase.co",
-    publishableKey: "GANTI-DENGAN-PUBLISHABLE-KEY-ANDA",
+    url: "https://rspejfourzolvpmmhwku.supabase.co",
+    publishableKey: "sb_publishable_2u9rdhrZuzynhZF4CdwYvA_sK1pa13Y",
   },
 
   // ---------------------------------------------------------------
@@ -40,7 +40,7 @@ export const config = {
   //   https://drive.google.com/drive/folders/<ID-FOLDER>
   // Kunci rahasia Google (client secret, refresh token) TIDAK di sini, tetapi di pengaturan Vercel.
   // ---------------------------------------------------------------
-  driveFolderId: "GANTI-DENGAN-ID-FOLDER-DRIVE",
+  driveFolderId: "https://drive.google.com/drive/folders/1VLxJj7mpr1uXzySipNv3Yc8n48n7Jqqn?usp=sharing",
 
   // File sampai ukuran ini disimpan di Supabase Storage; yang lebih besar ke Google Drive.
   smallFileMaxBytes: 1 * 1024 * 1024,
@@ -49,7 +49,7 @@ export const config = {
   maxFileSizeMB: 100,
 
   // Nama organisasi yang tampil di aplikasi.
-  orgName: "Safari DK",
+  orgName: "DKC TMG",
 
   // Label periode kepengurusan (teks biasa, tampil di menu samping dan halaman masuk).
   period: "Periode 2026–2031",
